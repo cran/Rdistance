@@ -1,6 +1,6 @@
-0eb8cf2fb49cb656428251ade56a3db0 *DESCRIPTION
+6aab6c4f11e3999fe8a7b9210120f0ac *DESCRIPTION
 2db2c9ea1d577b695cbb86bcc0aa104b *NAMESPACE
-e558a25fa48871d5330e192d3dd6c649 *NEWS.md
+f2bea036105b0ca8834e968f8db5c317 *NEWS.md
 16a6bbe0f3d9ae0b7192c16b7e01d63f *R/AIC.dfunc.R
 b63076c0695018a02bcda6d42b3ed6d4 *R/EDR.R
 e6bf2a28fe3a22eee085dfbed03298e2 *R/ESW.r
@@ -18,7 +18,7 @@ be1c1ea2b70de03023d65130bf8e4bc1 *R/RdistDf.R
 d080f625da85b9d88068ff295b1ffd37 *R/abundEstim.R
 8d78e0c8132aadd1a19f73f48e7ef4a0 *R/autoDistSamp.R
 ed1fc51bab52b198c2622910f232bb58 *R/bcCI.R
-1a6e8d9d87fdc64d9fd468c84e111c05 *R/bootstrap.R
+bbcf37df5935ba2dc16da0b8c9fc38c2 *R/bootstrap.R
 4c5f28a85ec07208597e09f3ca7a3aac *R/bspline.expansion.R
 a732925769dfee5e9ef108546f954190 *R/calcLineLength.R
 50f3fb963ff16a8d0a200e5d32d53bc3 *R/checkNEvalPts.R
@@ -37,7 +37,7 @@ b6fb8423ec3468f4622aeb6646ed09f0 *R/drawTransects.R
 854c14f25db76b622161410061379b2e *R/effectiveDistance.R
 cd16dcd528b71ebeeee6d6f92ebdaa01 *R/effort.R
 de26ffb289578ffac47c4bb5eba4527e *R/errDataUnk.R
-c0fe583a510b79abaa02ab087ba1c919 *R/estimateN.r
+fd8a8726dcc6c53572f7e7d360013131 *R/estimateN.r
 aba0585a9d058effa14a0785ca997727 *R/exampleSurveyPoly.R
 f8e4b0b4eec5a3e9e45b88ab61c3adaf *R/expandW.R
 00f88e8ed992554fb851931bb52fdbe8 *R/expansionTerms.R
@@ -63,7 +63,7 @@ e802520678fdffe2ba72c650b7555b35 *R/integrateHalfnormLines.R
 9683779152eebf77548ed454d179c524 *R/integrateKey.R
 272ed42d7a89e3c7d332c4cce0bc19a7 *R/integrateNegexpLines.R
 17ffd04029fb9efc9f5763a56dcbce4d *R/integrateNegexpPoints.R
-a2809d4963a82356b8d7da9737b9c3e0 *R/integrateNumeric.R
+08c83ba4ef00ee0a71efd4a095b23033 *R/integrateNumeric.R
 4264284ce0a34567c95cc1d08746fde4 *R/integrateOneStepLines.R
 6a0205448edb339339721377de88980c *R/integrateOneStepNumeric.R
 c60650780f494f356610c8418f460836 *R/integrateOneStepPoints.R
@@ -149,7 +149,7 @@ c42972ebc274e5d57da6a3f397cbd9cb *data/sparrowSiteData.rda
 7d8a744402f18e1a1f75070698a6bc3a *data/thrasherDetectionData.rda
 dd4337734462d6e4b930ce227bdefa35 *data/thrasherDf.rda
 a01811616936bd04d73adc4023f4af42 *data/thrasherSiteData.rda
-ad94993699f31aaa9598ddf7a9d61226 *inst/WORDLIST
+1a6b0237b75e645b693e91fd1fbac1ec *inst/WORDLIST
 fa568598e46c202273af34b84d1ae400 *man/AIC.dfunc.Rd
 8de135253263f910f734b5408e36e5e5 *man/EDR.Rd
 b3fde461cba6c116511c5b2df927f197 *man/ESW.Rd
@@ -212,7 +212,7 @@ f2e68ef2efb554b842bfcbb1eb49b74f *man/integrateHuberLines.Rd
 24ed7df7e300475600d457ad42c7ab42 *man/integrateKey.Rd
 69b93308b33e42b8f80c2c69d71f39f3 *man/integrateNegexpLines.Rd
 3a83cae0f7b182052be39ff85cad25ab *man/integrateNegexpPoints.Rd
-b464a82aaee3abe890db9829172cfe09 *man/integrateNumeric.Rd
+57e87a6b1b3ee486d0efad989ad6e747 *man/integrateNumeric.Rd
 cebbb25293b28a950c81f1011e21fc68 *man/integrateOneStepLines.Rd
 279f8e3dbda2015aaf762a43e86034ef *man/integrateOneStepNumeric.Rd
 ce7c15ed19f52a699c5ab3b292e577b7 *man/integrateOneStepPoints.Rd
